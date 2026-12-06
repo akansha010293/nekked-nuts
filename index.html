@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f1e8">
+<title>Nekked Nuts | A little baking, a lot of love</title>
+<style>
+:root{--cream:#f7f1e8;--paper:#fffdf8;--cocoa:#4c3027;--brown:#76503d;--sage:#66735b;--line:#e7d9c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--cocoa);font:17px/1.65 Georgia,serif}
+nav,main,footer{max-width:1080px;margin:auto;padding-left:6%;padding-right:6%}
+nav{padding-top:24px;padding-bottom:24px;display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:bold;font-size:1.5rem;letter-spacing:.06em}nav a{font:600 .88rem Arial;color:var(--cocoa);text-decoration:none;margin-left:15px}
+.hero{padding-top:55px;padding-bottom:75px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.eyebrow{font:700 .72rem Arial;text-transform:uppercase;letter-spacing:.18em;color:var(--sage)}
+h1{font-size:clamp(3.5rem,8vw,6rem);line-height:.94;letter-spacing:-.05em;margin:18px 0}h1 em{color:var(--brown)}
+h2{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.08;letter-spacing:-.035em;margin:12px 0 20px}
+p{max-width:700px}.hero-art{min-height:340px;border-radius:48% 48% 18px 18px;background:radial-gradient(circle at 32% 30%,#8a563c 0 8%,transparent 8.5%),radial-gradient(circle at 67% 36%,#b47a4d 0 9%,transparent 9.5%),radial-gradient(circle at 48% 68%,#6c4534 0 9%,transparent 9.5%),linear-gradient(135deg,#ead8c1,#c8a886);display:grid;place-items:center}
+.jar{background:#fffaf1e8;border:5px solid #fff9;padding:35px 25px;border-radius:22px;text-align:center;box-shadow:0 14px 34px #67442b22;transform:rotate(-3deg)}
+.jar strong{font-size:1.8rem;line-height:1.1}.jar small{display:block;font:700 .65rem Arial;letter-spacing:.14em;margin-top:12px}
+section{padding:70px 6%}.panel{background:var(--paper);text-align:center}.inner{max-width:850px;margin:auto}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:center;text-align:left}
+.photo-note{min-height:270px;border-radius:18px;background:linear-gradient(145deg,#ead8c1,#c8a886);display:grid;place-items:center;text-align:center;padding:24px;color:#65452f}
+.product{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}.product-art{min-height:270px;border-radius:18px;background:radial-gradient(circle at 35% 35%,#8a563c 0 8%,transparent 8.5%),radial-gradient(circle at 62% 40%,#b47a4d 0 9%,transparent 9.5%),radial-gradient(circle at 48% 68%,#6c4534 0 9%,transparent 9.5%),linear-gradient(135deg,#ead8c1,#c8a886);display:grid;place-items:center}
+.product-art span{background:#fffaf1e8;padding:20px;border-radius:12px;text-align:center;font-weight:bold;font-size:1.35rem}
+.facts{display:flex;gap:10px;flex-wrap:wrap}.facts span{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font:600 .8rem Arial}
+.ingredients{background:#efe4d5}.ingredient-box{background:var(--paper);padding:28px;border-radius:18px}.allergens{margin-top:20px;padding:15px;border-left:4px solid #a34d37;background:#f8e9e3;font:700 .9rem/1.6 Arial}
+.feedback{background:var(--sage);color:white;text-align:center}.feedback .eyebrow{color:#ead8c1}
+.btn{display:inline-block;background:var(--cocoa);color:white;text-decoration:none;padding:12px 22px;border-radius:99px;font:700 .9rem Arial;margin-top:12px}
+.feedback .btn{background:#fffdf8;color:var(--cocoa)}footer{text-align:center;padding-top:25px;padding-bottom:30px;font: .8rem Arial;color:#806b5d}
+@media(max-width:700px){.hero,.about,.product{grid-template-columns:1fr}.hero{padding-top:30px}.hero-art{min-height:270px}section{padding-top:55px;padding-bottom:55px}nav a{margin-left:0;margin-right:12px}}
+</style>
+</head>
+<body>
+<nav><div class="brand">NEKKED NUTS</div><div><a href="#story">My story</a><a href="#bites">The bites</a><a href="#ingredients">Ingredients</a><a href="#feedback">Contact</a></div></nav>
+<main>
+<header class="hero"><div><div class="eyebrow">A little nutty. A lot of love.</div><h1>Good things<br>come in <em>little</em><br>bites.</h1><p>A small baking adventure inspired by a love of making delicious things and sharing a little happiness with others.</p><a class="btn" href="#bites">Meet the chocolate balls</a></div><div class="hero-art" aria-label="Nekked Nuts jar illustration"><div class="jar"><strong>NEKKED<br>NUTS</strong><small>MIXED NUT<br>CHOCOLATE BALLS</small></div></div></header>
+</main>
+<section class="panel" id="story"><div class="inner about"><div class="photo-note">A little space for the founder's photo<br>❤️</div><div><div class="eyebrow">A little about me</div><h2>Code by day, bake with love by passion!</h2><p>By day, I’m a Software Developer at VicRoads. Outside work, you’ll find me in my happy place — the kitchen, baking little treats and sharing happiness with others.</p><p>Nekked Nuts is my little passion project, starting with Mixed Nut Chocolate Balls made with lots of love.</p><p><strong>A little bit of coding, a little bit of baking, and a whole lot of love! 🥜❤️</strong></p></div></div></section>
+<section id="bites"><div class="inner product"><div class="product-art"><span>Mixed Nut<br>Chocolate Balls<br><small>MADE WITH LOVE ♥</small></span></div><div><div class="eyebrow">A first little creation</div><h2>Mixed Nut Chocolate Balls</h2><p>A tasty little bite made with a mix of nuts and chocolate. Perfect for sharing or enjoying when you fancy a chocolatey treat.</p><div class="facts"><span>5 balls per jar</span><span>Net weight: 106 g</span><span>Made with love</span></div></div></div></section>
+<section class="ingredients" id="ingredients"><div class="inner"><div class="eyebrow">What's in the jar</div><h2>Ingredients &amp; allergen information</h2><div class="ingredient-box"><h3>Mixed Nut Chocolate Balls</h3><p><strong>Ingredients:</strong> Almonds, cashews, cocoa powder, milk powder, monkfruit sweetener, salt, pistachios, walnuts, peanut oil.</p><div class="allergens">ALLERGENS: CONTAINS ALMOND, CASHEW, PISTACHIO, WALNUT, PEANUT, MILK AND SOY.</div><p style="font: .83rem Arial;color:#78675b">Net weight: 106 g · 5 balls per jar</p></div></div></section>
+<section class="feedback" id="feedback"><div class="inner"><div class="eyebrow">Your thoughts mean a lot</div><h2>Want to say hello?</h2><p>Curious to try a jar, have feedback or suggestions, or simply want to cheer on this little venture? I’d love to hear from you.</p><a class="btn" href="mailto:YOUR_EMAIL_ADDRESS?subject=Hello%20Nekked%20Nuts">Email Nekked Nuts</a><p style="font: .8rem Arial;margin-top:18px">Replace YOUR_EMAIL_ADDRESS with your contact email before publishing.</p></div></section>
+<footer>© Nekked Nuts · A little baking, a lot of love.</footer>
+</body></html>
