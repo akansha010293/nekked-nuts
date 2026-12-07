@@ -215,6 +215,61 @@ section {
   font: 600 .8rem Arial;
 }
 
+.nutrition-section {
+  background: var(--paper);
+}
+
+.nutrition-card {
+  max-width: 760px;
+  margin: 28px auto 0;
+  padding: 28px;
+  background: #f7f1e8;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  text-align: left;
+}
+
+.nutrition-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+}
+
+.nutrition-card .serving-note {
+  margin: 0 0 20px;
+  color: #806b5d;
+  font: .88rem Arial;
+}
+
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+  font: .95rem Arial, sans-serif;
+}
+
+.nutrition-table th,
+.nutrition-table td {
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.nutrition-table th {
+  color: var(--cocoa);
+  text-align: left;
+  font-weight: 700;
+}
+
+.nutrition-table td:last-child,
+.nutrition-table th:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.nutrition-footnote {
+  margin: 18px 0 0;
+  color: #806b5d;
+  font: .8rem/1.5 Arial;
+}
+
 .ingredients {
   background: #efe4d5;
 }
@@ -329,12 +384,13 @@ footer {
 
 </head>
 <body>
-<nav><div class="brand">NEKKED NUTS</div><div><a href="#story">My story</a><a href="#bites">The bites</a><a href="#ingredients">Ingredients</a><a href="#feedback">Contact</a></div></nav>
+<nav><div class="brand">NEKKED NUTS</div><div><a href="#story">My story</a><a href="#bites">The bites</a><a href="#ingredients">Ingredients</a><a href="#nutrition">Nutrition</a><a href="#feedback">Contact</a></div></nav>
 <main>
 <header class="hero"><div><div class="eyebrow">A little nutty. A lot of love.</div><h1>Good things<br>come in <em>little</em><br>bites.</h1><p>A small baking adventure inspired by a love of making delicious things and sharing a little happiness with others.</p><a class="btn" href="#bites">Meet the chocolate balls</a></div><div class="hero-art" aria-label="Nekked Nuts jar illustration"><div class="jar"><strong>NEKKED<br>NUTS</strong><small>MIXED NUT<br>CHOCOLATE BALLS</small></div></div></header>
 </main>
 <section class="panel" id="story"><div class="inner about"><img class="about-photo" src="about-me.jpg" alt="Founder of Nekked Nuts"><div><div class="eyebrow">A little about me</div><h2>Code by day, bake with love by passion!</h2><p>By day, I’m a Software Developer Outside work, you’ll find me in my happy place, the kitchen, baking little treats and sharing happiness with others.</p><p>Nekked Nuts is my little passion project, starting with Mixed Nut Chocolate Balls made with lots of love.</p><p><strong>A little bit of coding, a little bit of baking, and a whole lot of love! 🥜❤️</strong></p></div></div></section>
 <section id="bites"><div class="inner product"><div class="product-art"><span>Mixed Nut<br>Chocolate Balls<br><small>MADE WITH LOVE ♥</small></span></div><div><div class="eyebrow">A first little creation</div><h2>Mixed Nut Chocolate Balls</h2><p>A tasty little bite made with a mix of nuts and chocolate. Perfect for sharing or enjoying when you fancy a chocolatey treat.</p><div class="facts"><span>5 balls per jar</span><span>Net weight: 106 g</span><span>Made with love</span></div></div></div></section>
+<section class="nutrition-section" id="nutrition"><div class="inner"><div class="eyebrow">A little goodness in every bite</div><h2>Nutritional information</h2><p>Estimated nutritional values for our Mixed Nut Chocolate Balls.</p><div class="nutrition-card"><h3>Per ball</h3><p class="serving-note">One ball · Jar contains 5 balls (106 g)</p><table class="nutrition-table"><thead><tr><th>Nutrient</th><th>Per ball</th></tr></thead><tbody><tr><td>Energy</td><td>110–125 kcal</td></tr><tr><td>Protein</td><td>3–4 g</td></tr><tr><td>Fat</td><td>7–8 g</td></tr><tr><td>Saturated fat</td><td>1–1.5 g</td></tr><tr><td>Carbohydrates</td><td>9–11 g</td></tr><tr><td>Sugars</td><td>3–5 g</td></tr><tr><td>Dietary fibre</td><td>1.5–2 g</td></tr></tbody></table><h3 style="margin-top:28px">Per jar (5 balls)</h3><table class="nutrition-table"><thead><tr><th>Nutrient</th><th>Per jar</th></tr></thead><tbody><tr><td>Energy</td><td>550–625 kcal</td></tr><tr><td>Protein</td><td>15–20 g</td></tr><tr><td>Fat</td><td>35–40 g</td></tr><tr><td>Saturated fat</td><td>5–7.5 g</td></tr><tr><td>Carbohydrates</td><td>45–55 g</td></tr><tr><td>Sugars</td><td>15–25 g</td></tr><tr><td>Dietary fibre</td><td>7.5–10 g</td></tr></tbody></table><p class="nutrition-footnote">These are estimates based on the figures provided and are not laboratory-verified. Actual values may vary with ingredient quantities and batch size.</p></div></div></section>
 <section class="ingredients" id="ingredients"><div class="inner"><div class="eyebrow">What's in the jar</div><h2>Ingredients &amp; allergen information</h2><div class="ingredient-box"><h3>Mixed Nut Chocolate Balls</h3><p><strong>Ingredients:</strong> Almonds, cashews, cocoa powder, milk powder, monkfruit sweetener, salt, pistachios, walnuts, peanut oil.</p><div class="allergens">ALLERGENS: CONTAINS ALMOND, CASHEW, PISTACHIO, WALNUT, PEANUT, MILK AND SOY.</div><p style="font: .83rem Arial;color:#78675b">Net weight: 106 g · 5 balls per jar</p></div></div></section>
 <section class="feedback" id="feedback"><div class="inner"><div class="eyebrow">Your thoughts mean a lot</div><h2>Want to say hello?</h2><p>Curious to try a jar, have feedback or suggestions, or simply want to cheer on this little venture? I’d love to hear from you.</p><a class="btn" href="mailto:akanshagupta939@gmail.com?subject=Hello%20Nekked%20Nuts">Email Nekked Nuts</a><p style="font: .8rem Arial;margin-top:18px">akanshagupta939@gmail.com</p></div></section>
 <footer>© Nekked Nuts · A little baking, a lot of love.</footer>
